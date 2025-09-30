@@ -1,0 +1,9 @@
+pandas
+PySide6
+openpyxl
+pytest
+pytest-qt
+PySide6
+pytest-xvfb
+xvfbwrapper
+
